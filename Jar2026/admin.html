@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<meta charset="UTF-8">
+<title>Upload Slides</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+padding:40px;
+}
+
+.drop{
+border:3px dashed #aaa;
+padding:60px;
+font-size:22px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Upload Slides</h2>
+
+<div class="drop" id="drop">
+Drag images or videos here
+</div>
+
+<script>
+
+let drop=document.getElementById("drop")
+
+drop.ondragover=e=>e.preventDefault()
+
+drop.ondrop=e=>{
+
+e.preventDefault()
+
+alert("Upload feature requires Netlify Identity or CMS connection.")
+
+}
+
+</script>
+
+</body>
+
+</html>
